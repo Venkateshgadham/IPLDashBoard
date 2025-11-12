@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap');
+
+.latest-card {
+  background-color: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.latest-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.latest-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.latest-team {
+  font-family: 'Bree Serif', serif;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.latest-date,
+.latest-venue,
+.latest-result {
+  color: #ffffff;
+}
+
+.latest-logo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.divider {
+  border-color: #475569;
+  margin: 12px 0;
+}
+
+.latest-bottom {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  row-gap: 8px;
+}
+
+.label {
+  color: #ffffff;
+  opacity: 0.8;
+}
+.value {
+  color: #ffffff;
+}
